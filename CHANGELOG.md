@@ -1,5 +1,13 @@
 # Changelog
 
+## [0.17.17](https://github.com/dadrus/heimdall/compare/v0.17.16...v0.17.17) (2026-06-07)
+
+
+### Dependencies
+
+* update go-cloud monorepo to v0.46.0 ([#3299](https://github.com/dadrus/heimdall/issues/3299)) ([0e3e2f2](https://github.com/dadrus/heimdall/commit/0e3e2f21afaa8f8bc44d31c99495fb6606448706))
+* update golang to v1.26.4 ([#3298](https://github.com/dadrus/heimdall/issues/3298)) ([66b46a3](https://github.com/dadrus/heimdall/commit/66b46a3da4bfbf8236f6326d42664ad300a32999))
+
 ## [0.17.16](https://github.com/dadrus/heimdall/compare/v0.17.15...v0.17.16) (2026-06-02)
 
 
